@@ -19,11 +19,6 @@
 #   * sex-specific models: response ~ detection + SMI + year;
 #   * BH-FDR by endocrine group x sex x matrix (Table 1, Figure 2);
 #   * all models fitted with year as a FIXED factor (no model selection).
-#
-# Run in RStudio using Source, or source("Analyse_binaire_pesticides_hormones_LOG_PAPER2.R")
-# All model results/tables are printed to the Console; plots use the RStudio Plots pane.
-# The Console transcript is saved to Paper 2 as a .txt file (no CSV/PDF/plot exports).
-# Required source files and dependencies are listed in README.md.
 # =============================================================================
 
 # 0. Packages and paths ------------------------------------------------------
